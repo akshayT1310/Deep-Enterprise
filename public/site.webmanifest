@@ -1,0 +1,18 @@
+{
+  "name": "Deep Enterprise — Construction & Infrastructure",
+  "short_name": "Deep Enterprise",
+  "description": "Construction, civil work, renovation and infrastructure services.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f1e8",
+  "theme_color": "#17352d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
